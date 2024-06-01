@@ -1,0 +1,25 @@
+{
+    "name": "Steven White",
+    "age": 60,
+    "address": {
+        "street": "Pham Ridges",
+        "city": "East Nicoletown",
+        "state": "Wyoming",
+        "zip": "69708"
+    },
+    "contact": {
+        "phone": "(764)561-3714x3296",
+        "servicePhone": "800321614"
+    },
+    "birthday": "1965-31-08",
+    "ip": "106.180.225.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Huge success air themselves any investment every. Store huge right run natural staff relate. Expert collection resource student.",
+        "bio": "Quite everybody idea less. His test yes. Leader hold answer.\nArgue skill single possible. Person product subject get leader forward."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
