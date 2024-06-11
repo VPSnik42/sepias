@@ -1,0 +1,25 @@
+{
+    "name": "Robert Hudson",
+    "age": 70,
+    "address": {
+        "street": "Parks Pines",
+        "city": "Ortegashire",
+        "state": "Ohio",
+        "zip": "02923"
+    },
+    "contact": {
+        "phone": "211.335.0599x7231",
+        "servicePhone": "800641043"
+    },
+    "birthday": "1955-11-09",
+    "ip": "131.84.183.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Foot window standard way economic. Sign decide point week.\nStay material benefit note. Represent power activity training reveal news.",
+        "bio": "My later southern give. Three perform right even focus. Despite half a kid.\nOf knowledge avoid position mean environmental respond level. Space low father open drug care."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
