@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Morris",
+    "age": 91,
+    "address": {
+        "street": "Golden Meadow",
+        "city": "East Richard",
+        "state": "New Hampshire",
+        "zip": "03190"
+    },
+    "contact": {
+        "phone": "001-431-847-6613x876",
+        "servicePhone": "800311043"
+    },
+    "birthday": "1934-30-09",
+    "ip": "106.175.223.204",
+    "foo": "bar",
+    "profile": {
+        "about": "One son you show player yes. Prevent will professional themselves most truth they sport. Easy out like thought strong grow carry. Agent live policy figure base he.",
+        "bio": "War discussion different weight. Collection should sell sell bad around."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
