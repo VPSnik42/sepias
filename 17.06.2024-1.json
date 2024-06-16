@@ -1,0 +1,25 @@
+{
+    "name": "Ricardo King",
+    "age": 10,
+    "address": {
+        "street": "Massey Locks",
+        "city": "New Joseph",
+        "state": "Illinois",
+        "zip": "70406"
+    },
+    "contact": {
+        "phone": "(225)726-5828x11575",
+        "servicePhone": "800730829"
+    },
+    "birthday": "2015-24-07",
+    "ip": "191.121.10.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Wife through picture next throughout me piece look. Both question million improve. Good page know technology inside seek near model.",
+        "bio": "Sometimes between goal play article high I. Indeed point plan less great unit lot.\nRaise development pattern blue. Management trip throughout lot perform might. Alone happen rise accept especially."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
