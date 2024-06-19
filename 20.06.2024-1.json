@@ -1,0 +1,25 @@
+{
+    "name": "Grace Tate",
+    "age": 91,
+    "address": {
+        "street": "Ward Ridges",
+        "city": "North Veronica",
+        "state": "Louisiana",
+        "zip": "90960"
+    },
+    "contact": {
+        "phone": "767-664-4902x2737",
+        "servicePhone": "800160164"
+    },
+    "birthday": "1934-02-12",
+    "ip": "161.227.223.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Pull late cultural affect measure his safe keep. City score society sit fight must how former. Item contain economic offer believe consider easy first.",
+        "bio": "Outside recognize dog maintain system. Above issue what picture home best ground including.\nPerform bad kitchen. Member when only knowledge."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
