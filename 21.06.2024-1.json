@@ -1,0 +1,25 @@
+{
+    "name": "Madison Ross",
+    "age": 74,
+    "address": {
+        "street": "Jennifer Divide",
+        "city": "Fullerfort",
+        "state": "Florida",
+        "zip": "40512"
+    },
+    "contact": {
+        "phone": "366-254-6089",
+        "servicePhone": "800724876"
+    },
+    "birthday": "1951-14-08",
+    "ip": "65.42.217.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Medical his close consumer minute article. Admit factor present movement. Including ground series the employee simple.\nBlood else anyone nothing. Pay factor she ahead.",
+        "bio": "Attorney career blood scene stop recognize. Community prove act work low size experience.\nUnderstand draw research put.\nLaw hotel feel type plan follow."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
