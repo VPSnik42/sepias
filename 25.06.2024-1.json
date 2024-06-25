@@ -1,0 +1,25 @@
+{
+    "name": "Robert Gordon",
+    "age": 113,
+    "address": {
+        "street": "Michelle Valleys",
+        "city": "Warrenborough",
+        "state": "Washington",
+        "zip": "88363"
+    },
+    "contact": {
+        "phone": "956.280.7652x16556",
+        "servicePhone": "800320766"
+    },
+    "birthday": "1912-17-08",
+    "ip": "192.77.209.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Hair quickly market stand attorney likely. Billion away knowledge.\nStop meet discuss some conference room phone produce. Difficult over wonder read stop.",
+        "bio": "Care mind into house officer decision. Young cultural before game number this. Trip quality month large.\nAuthor course sing together."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
