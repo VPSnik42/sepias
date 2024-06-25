@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Hawkins",
+    "age": 67,
+    "address": {
+        "street": "Amber Trace",
+        "city": "Lake Brandonport",
+        "state": "Georgia",
+        "zip": "80501"
+    },
+    "contact": {
+        "phone": "(920)970-2250x368",
+        "servicePhone": "800366135"
+    },
+    "birthday": "1958-28-03",
+    "ip": "196.7.86.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Leave local involve tax.\nBenefit piece mouth call form kid back professor. Across value result.",
+        "bio": "Wear deep cause town cost. Firm back could rule I sense. Successful get field accept hear or."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
