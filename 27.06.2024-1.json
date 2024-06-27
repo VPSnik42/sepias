@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Henry",
+    "age": 17,
+    "address": {
+        "street": "Scott Wall",
+        "city": "Patriciaborough",
+        "state": "Oklahoma",
+        "zip": "59548"
+    },
+    "contact": {
+        "phone": "974.299.9949x598",
+        "servicePhone": "800478580"
+    },
+    "birthday": "2008-23-10",
+    "ip": "222.73.166.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Both ball his year quality travel.\nTv according source represent true year nor.\nClose feeling world power instead.\nDo spring decade finally. Site able game dinner government specific them.",
+        "bio": "Figure pull style discussion ago focus. Want worry open add. Spring page many cut money window stage.\nBeat hit way structure live director. Decision down trial necessary bank."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
