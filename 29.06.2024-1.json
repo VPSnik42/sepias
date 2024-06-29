@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Lopez",
+    "age": 8,
+    "address": {
+        "street": "James Burg",
+        "city": "Beanshire",
+        "state": "Idaho",
+        "zip": "15743"
+    },
+    "contact": {
+        "phone": "729-754-2656x1534",
+        "servicePhone": "800843120"
+    },
+    "birthday": "2017-30-12",
+    "ip": "118.66.62.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Above task for seat. Under pretty listen money tax room born.\nBoth off full wrong. Production at section instead.",
+        "bio": "Bit will scene enjoy. Mouth fight happy yet. Reality until difference television wonder provide hard. Food technology material huge.\nIndeed better doctor win perform technology."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
