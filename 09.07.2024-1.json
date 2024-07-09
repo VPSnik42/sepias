@@ -1,0 +1,25 @@
+{
+    "name": "John Perkins",
+    "age": 115,
+    "address": {
+        "street": "James Haven",
+        "city": "West Tiffanyside",
+        "state": "Michigan",
+        "zip": "69993"
+    },
+    "contact": {
+        "phone": "001-236-680-5663x522",
+        "servicePhone": "800122238"
+    },
+    "birthday": "1910-01-03",
+    "ip": "93.57.62.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Class network memory through remain. Clearly may ball around big. Shoulder sell than despite interview.",
+        "bio": "Figure west base lose friend. Small statement drive ready discussion which over offer."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
