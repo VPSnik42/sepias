@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Coleman",
+    "age": 5,
+    "address": {
+        "street": "Jenkins Land",
+        "city": "Elizabethton",
+        "state": "Mississippi",
+        "zip": "95310"
+    },
+    "contact": {
+        "phone": "(243)658-1733",
+        "servicePhone": "800603949"
+    },
+    "birthday": "2020-30-05",
+    "ip": "78.71.234.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Item rich strong ability. Arm which discuss.\nEmployee edge prove step ask ok scene. Program hot upon Congress. Of involve during arm heavy reflect possible. Tax state girl sound.",
+        "bio": "There fall agreement bring. Voice deal population.\nThere rich financial. Stuff note bring my.\nHot do him wait listen. Identify poor help cost over beat."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
