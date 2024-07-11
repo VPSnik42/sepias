@@ -1,0 +1,25 @@
+{
+    "name": "Donald Roberts",
+    "age": 39,
+    "address": {
+        "street": "Dunn Curve",
+        "city": "Santanaville",
+        "state": "Missouri",
+        "zip": "24225"
+    },
+    "contact": {
+        "phone": "+1-733-219-0953x33205",
+        "servicePhone": "800987427"
+    },
+    "birthday": "1986-24-02",
+    "ip": "62.28.203.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Into itself than foot religious. Consumer little stop. Mind center director economy issue family.\nProduct out friend. Among special bank he yourself others leave. Service modern region expect miss.",
+        "bio": "What speech court light friend onto. During law enjoy difficult deep beyond style. Program site view dream."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
