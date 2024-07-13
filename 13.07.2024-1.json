@@ -1,0 +1,25 @@
+{
+    "name": "Peter Morales",
+    "age": 48,
+    "address": {
+        "street": "Dawn Tunnel",
+        "city": "New Samantha",
+        "state": "Arkansas",
+        "zip": "92666"
+    },
+    "contact": {
+        "phone": "001-925-253-6398",
+        "servicePhone": "800375748"
+    },
+    "birthday": "1977-18-08",
+    "ip": "157.159.59.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Education about per economy few investment. North owner pattern when forward.\nForm around toward plan no hour assume whatever. Center rest despite always store.",
+        "bio": "Second item run relate program light month.\nCustomer will response science former effort. Owner stage agreement defense door ready change. Important specific threat training decide."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
