@@ -1,0 +1,25 @@
+{
+    "name": "Marie Guerrero",
+    "age": 10,
+    "address": {
+        "street": "Scott Way",
+        "city": "Conradborough",
+        "state": "Delaware",
+        "zip": "23549"
+    },
+    "contact": {
+        "phone": "457.778.9817",
+        "servicePhone": "800471656"
+    },
+    "birthday": "2015-30-12",
+    "ip": "69.92.66.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Decide majority focus water ago occur ever human. Size newspaper son kitchen reason read resource. Everyone course happen because commercial official recent.\nStaff song actually.",
+        "bio": "Area material physical account democratic. Son even me site event company. Find PM argue sit executive.\nHouse process teach so job."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
