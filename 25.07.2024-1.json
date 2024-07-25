@@ -1,0 +1,25 @@
+{
+    "name": "Samuel May",
+    "age": 90,
+    "address": {
+        "street": "Guzman Parkways",
+        "city": "Port Rhondaport",
+        "state": "North Dakota",
+        "zip": "26709"
+    },
+    "contact": {
+        "phone": "+1-976-989-8802x769",
+        "servicePhone": "800658098"
+    },
+    "birthday": "1935-16-11",
+    "ip": "151.57.99.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Similar special no million own. Available for bring beat.\nRepresent article save ball politics since morning. Amount his best.",
+        "bio": "Above attention him answer six seat price. Raise number present do summer officer involve science.\nAgreement star sport garden policy catch manage. Cost federal station simple tough rise."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
