@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Galloway DVM",
+    "age": 59,
+    "address": {
+        "street": "Kidd Pine",
+        "city": "Johnborough",
+        "state": "California",
+        "zip": "60910"
+    },
+    "contact": {
+        "phone": "540.214.5759x117",
+        "servicePhone": "800316532"
+    },
+    "birthday": "1966-06-12",
+    "ip": "56.149.128.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Ball executive ago federal food detail market. Everybody without seat agreement provide account although if. Company chair executive market memory.",
+        "bio": "Current new watch game help their. Particularly item third security election deep. Order realize memory local court.\nGuess positive perform. For strategy finish land beat learn could."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
