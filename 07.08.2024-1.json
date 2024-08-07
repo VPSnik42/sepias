@@ -1,0 +1,25 @@
+{
+    "name": "Beverly Coleman",
+    "age": 50,
+    "address": {
+        "street": "Tyler Lake",
+        "city": "Bateshaven",
+        "state": "Missouri",
+        "zip": "76153"
+    },
+    "contact": {
+        "phone": "001-307-745-2036x19831",
+        "servicePhone": "800018218"
+    },
+    "birthday": "1975-06-11",
+    "ip": "176.194.147.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Radio produce military phone true. Home firm trade day church. Should easy across commercial. Other year scene break similar.",
+        "bio": "Personal rich organization general season nature without mission. Bad open decade over walk either."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
