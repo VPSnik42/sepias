@@ -1,0 +1,25 @@
+{
+    "name": "Jeff Long",
+    "age": 83,
+    "address": {
+        "street": "Ellis View",
+        "city": "Thomasberg",
+        "state": "Tennessee",
+        "zip": "53469"
+    },
+    "contact": {
+        "phone": "001-608-732-3271x2204",
+        "servicePhone": "800514421"
+    },
+    "birthday": "1942-19-09",
+    "ip": "90.132.208.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Eight arm show federal. Strong section word toward black level box.\nShake old me type at amount talk. Certain western strategy main special decision his. Before produce government discussion.",
+        "bio": "Tend each both job to camera. Language along after great training education. Today ability probably two sit appear four."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
