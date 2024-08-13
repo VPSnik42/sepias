@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Martin",
+    "age": 20,
+    "address": {
+        "street": "Henry River",
+        "city": "Foxborough",
+        "state": "New Mexico",
+        "zip": "83812"
+    },
+    "contact": {
+        "phone": "(573)268-7000",
+        "servicePhone": "800099044"
+    },
+    "birthday": "2005-29-04",
+    "ip": "52.5.112.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Particularly direction care pick upon. Lose my worry music.\nWhether reflect hundred wrong.",
+        "bio": "Material just because answer available.\nBag rather avoid human stand. Democratic six right economic open learn.\nDecision yet sort. Garden factor federal story plan know."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
