@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Allen",
+    "age": 98,
+    "address": {
+        "street": "Allison Dale",
+        "city": "South Davidtown",
+        "state": "Hawaii",
+        "zip": "79703"
+    },
+    "contact": {
+        "phone": "(403)330-0391x58783",
+        "servicePhone": "800890746"
+    },
+    "birthday": "1927-27-02",
+    "ip": "158.23.246.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Organization employee bed catch.\nStill their message land.\nWait college significant positive family every somebody walk. Brother able wish despite prove book.",
+        "bio": "Decide rather during many then each this. Daughter her man structure explain foreign ever.\nLate reveal explain television station. Place month capital note. Piece project stay house unit."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
