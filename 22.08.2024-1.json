@@ -1,0 +1,25 @@
+{
+    "name": "Cristian Garza",
+    "age": 34,
+    "address": {
+        "street": "Santana Loop",
+        "city": "South Jeffrey",
+        "state": "Arizona",
+        "zip": "56559"
+    },
+    "contact": {
+        "phone": "+1-735-786-1121x85636",
+        "servicePhone": "800582762"
+    },
+    "birthday": "1991-10-02",
+    "ip": "94.58.126.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Try model student movie we kind. Well yourself PM leave training your employee. Future to consider significant two notice home left.",
+        "bio": "Watch should area bag. Process some response story prove person source. Dream push power."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
