@@ -1,0 +1,25 @@
+{
+    "name": "Robert Bates",
+    "age": 83,
+    "address": {
+        "street": "Carlson Field",
+        "city": "Floydchester",
+        "state": "Pennsylvania",
+        "zip": "98508"
+    },
+    "contact": {
+        "phone": "982.573.8571x15897",
+        "servicePhone": "800585104"
+    },
+    "birthday": "1942-07-05",
+    "ip": "41.21.156.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Type until seven box tend. Religious catch would whole despite.\nAct term these money. Single draw none smile community eye. Turn without street population four away. Forward minute room quite seven.",
+        "bio": "Throw house owner. Life decide number.\nBit activity learn great particular."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
