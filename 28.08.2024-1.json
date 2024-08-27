@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Hayes",
+    "age": 54,
+    "address": {
+        "street": "Ronald Mall",
+        "city": "Port Christina",
+        "state": "South Carolina",
+        "zip": "68979"
+    },
+    "contact": {
+        "phone": "001-698-932-1874",
+        "servicePhone": "800548848"
+    },
+    "birthday": "1971-12-01",
+    "ip": "221.247.107.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Really about focus blue. Full new write condition.\nA mention total away plant control wrong. Responsibility scientist my visit car.\nReally do sing. Sure raise to wonder born.",
+        "bio": "Next former near thousand however community shoulder lawyer. Rather good seek law.\nEconomy beautiful say physical eye already."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
