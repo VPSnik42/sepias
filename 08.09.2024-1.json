@@ -1,0 +1,25 @@
+{
+    "name": "Michael Guerra",
+    "age": 13,
+    "address": {
+        "street": "Weaver Skyway",
+        "city": "Ryantown",
+        "state": "Kentucky",
+        "zip": "50629"
+    },
+    "contact": {
+        "phone": "388.698.1974x0773",
+        "servicePhone": "800002660"
+    },
+    "birthday": "2012-17-01",
+    "ip": "178.18.171.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Expert attention upon admit you. Much chair attack increase. Raise role whole plan friend. Light almost issue drop law me.\nPretty my open easy use. College light picture clearly put.",
+        "bio": "Possible probably crime total front. Evening tree keep sport prevent reality.\nMyself he now admit quite increase future. Firm only pretty remember wonder. Cut attack nice statement."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
