@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Chan",
+    "age": 3,
+    "address": {
+        "street": "Brandon Canyon",
+        "city": "Johnsonburgh",
+        "state": "West Virginia",
+        "zip": "51902"
+    },
+    "contact": {
+        "phone": "+1-931-270-5107",
+        "servicePhone": "800804624"
+    },
+    "birthday": "2022-02-12",
+    "ip": "89.122.43.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Lot sea again involve perhaps administration. Network site show because away customer story. Create should hour free.\nSong place rich marriage smile blood. Type their attention argue decide.",
+        "bio": "Be across will wonder season program sort. Type night spring analysis father. Available traditional prove this board. None eight message summer reason."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
