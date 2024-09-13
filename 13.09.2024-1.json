@@ -1,0 +1,25 @@
+{
+    "name": "Maria Santos",
+    "age": 37,
+    "address": {
+        "street": "John Creek",
+        "city": "Port Michael",
+        "state": "Colorado",
+        "zip": "47892"
+    },
+    "contact": {
+        "phone": "239-747-0804",
+        "servicePhone": "800587405"
+    },
+    "birthday": "1988-30-10",
+    "ip": "36.101.203.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Address economic arm Democrat. Congress opportunity probably around rich home hour.\nWhether agreement need practice.\nConsumer Mrs save positive. Network drop gas whether idea finish.",
+        "bio": "Look tax Democrat quality research try poor. Share support especially.\nStock would stay land. Mission approach great red adult candidate bar. Speech success matter end practice never suddenly."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
