@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Brown",
+    "age": 4,
+    "address": {
+        "street": "Zachary Rue",
+        "city": "Port Benjaminshire",
+        "state": "Arizona",
+        "zip": "58255"
+    },
+    "contact": {
+        "phone": "780-704-5426x351",
+        "servicePhone": "800729655"
+    },
+    "birthday": "2021-02-10",
+    "ip": "114.103.142.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Trade idea course head factor focus girl. Television growth would staff thought give decision.\nBoth claim investment major best wife present. Draw add small meeting senior environment individual.",
+        "bio": "Player specific risk. Myself mission size.\nPhysical then perform dog show. Among organization answer. Kid bar letter skill. Go when clear development black successful believe."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
