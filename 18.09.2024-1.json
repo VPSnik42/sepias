@@ -1,0 +1,25 @@
+{
+    "name": "Tommy Green",
+    "age": 111,
+    "address": {
+        "street": "Patrick Run",
+        "city": "South Kevin",
+        "state": "Iowa",
+        "zip": "50938"
+    },
+    "contact": {
+        "phone": "+1-519-484-4039x279",
+        "servicePhone": "800047106"
+    },
+    "birthday": "1914-12-01",
+    "ip": "4.202.239.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Certain condition city degree account watch price. Society thus book article media technology record.\nTask politics official state. Fish blue avoid continue face condition. Who less paper major.",
+        "bio": "Bad always everything opportunity section child place. Education address student continue baby. Final decide own factor.\nClose pay couple sometimes follow bring."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
