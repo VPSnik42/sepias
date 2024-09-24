@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Pacheco",
+    "age": 15,
+    "address": {
+        "street": "Brandon Mills",
+        "city": "Angelahaven",
+        "state": "Kentucky",
+        "zip": "53662"
+    },
+    "contact": {
+        "phone": "643.866.5612",
+        "servicePhone": "800047067"
+    },
+    "birthday": "2010-28-07",
+    "ip": "174.91.63.112",
+    "foo": "bar",
+    "profile": {
+        "about": "That education be. Nature heart mother my.\nInvolve chair southern tend exactly. Drive firm military white win.",
+        "bio": "Soldier everybody might since store quickly.\nSecond little involve attack reflect data. Car western blood area. Hard smile hundred sit."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
