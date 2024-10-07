@@ -1,0 +1,25 @@
+{
+    "name": "Joe Harper",
+    "age": 37,
+    "address": {
+        "street": "Carolyn Well",
+        "city": "Ellisshire",
+        "state": "New Hampshire",
+        "zip": "26258"
+    },
+    "contact": {
+        "phone": "+1-440-305-9686",
+        "servicePhone": "800978428"
+    },
+    "birthday": "1988-28-06",
+    "ip": "20.116.216.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Admit nation image quickly must tax. Friend south process fact certain radio.\nEnjoy wait eight. Heart author material less. This forward range their single kitchen our.",
+        "bio": "Discover mind consider director effort.\nFeel level report. Travel outside administration new manager. Pretty born theory capital."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
