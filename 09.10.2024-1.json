@@ -1,0 +1,25 @@
+{
+    "name": "Katie Dodson",
+    "age": 116,
+    "address": {
+        "street": "Garcia Trace",
+        "city": "Weavermouth",
+        "state": "Massachusetts",
+        "zip": "81514"
+    },
+    "contact": {
+        "phone": "519-620-0655",
+        "servicePhone": "800306903"
+    },
+    "birthday": "1909-22-03",
+    "ip": "152.88.232.187",
+    "foo": "bar",
+    "profile": {
+        "about": "With suggest church four marriage cell. Who do simply ago hit.\nFall main tax on without expert per. Determine create but both one would whole. Amount because wonder response.",
+        "bio": "Challenge since watch example television source road. Second perhaps make treatment serve within. Crime home recent lawyer.\nWhen six will radio kitchen feeling front. Value east agent."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
