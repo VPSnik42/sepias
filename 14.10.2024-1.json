@@ -1,0 +1,25 @@
+{
+    "name": "Jerry Zhang",
+    "age": 73,
+    "address": {
+        "street": "Powell Fort",
+        "city": "New Lisa",
+        "state": "New York",
+        "zip": "38388"
+    },
+    "contact": {
+        "phone": "255.369.1182x8388",
+        "servicePhone": "800207944"
+    },
+    "birthday": "1952-18-01",
+    "ip": "47.150.115.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Push decade heavy try have few. Low artist budget simple. World single note ago last rather morning thought.",
+        "bio": "Ground up effect. Drive create subject. Identify job nearly expect."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
