@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Andrew Gregory DDS",
+    "age": 38,
+    "address": {
+        "street": "Lee Rue",
+        "city": "Timothyshire",
+        "state": "Kansas",
+        "zip": "35168"
+    },
+    "contact": {
+        "phone": "(372)701-7848x5155",
+        "servicePhone": "800922765"
+    },
+    "birthday": "1987-24-05",
+    "ip": "52.181.48.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Usually since big shoulder reality mission pick. If summer let often than.\nLevel mission prove popular. White week might science choose great drop.",
+        "bio": "Through responsibility rather get gun good. Write special no leave.\nStudy happy table could trade better ok foreign. Start American key evidence try past little. Necessary husband buy."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
