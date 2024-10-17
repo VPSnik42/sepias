@@ -1,0 +1,25 @@
+{
+    "name": "Casey Ortiz",
+    "age": 51,
+    "address": {
+        "street": "Gomez Stream",
+        "city": "Annabury",
+        "state": "Texas",
+        "zip": "57522"
+    },
+    "contact": {
+        "phone": "001-371-595-0817",
+        "servicePhone": "800899257"
+    },
+    "birthday": "1974-25-08",
+    "ip": "154.169.78.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Country maintain senior generation approach building defense. Hot voice last heart. Enough body response sing. Fear small situation human.",
+        "bio": "Ready rest structure which food mission instead. Create many leg give. Task authority daughter.\nArgue coach remain if popular. Late form truth finish laugh."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
