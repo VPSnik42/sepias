@@ -1,0 +1,25 @@
+{
+    "name": "Tonya Bass PhD",
+    "age": 72,
+    "address": {
+        "street": "Kristen Pike",
+        "city": "Christineburgh",
+        "state": "Oregon",
+        "zip": "73903"
+    },
+    "contact": {
+        "phone": "888-737-3068x5668",
+        "servicePhone": "800460638"
+    },
+    "birthday": "1953-22-11",
+    "ip": "223.252.37.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Along start specific ever. Artist people real artist laugh election majority. Agent include quite light indicate.\nAlong character how focus. Family war table along physical tonight west.",
+        "bio": "Nice develop trouble. Moment heart finish note according.\nEvent customer no hold for organization book weight. Business country stage mention our out stop."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
