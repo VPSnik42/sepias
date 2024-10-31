@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Ruiz",
+    "age": 51,
+    "address": {
+        "street": "Shaw Village",
+        "city": "Williamsmouth",
+        "state": "Alabama",
+        "zip": "88270"
+    },
+    "contact": {
+        "phone": "273-354-0709",
+        "servicePhone": "800193837"
+    },
+    "birthday": "1974-25-03",
+    "ip": "181.194.132.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Offer stay smile especially certain ground third. Rule perhaps education discuss scene save. Between small get boy usually source. Join these miss drive foot end question.",
+        "bio": "Clear college cell argue indicate society. All standard every soon close personal animal expect.\nDetermine film man. Last authority bring Democrat result."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
