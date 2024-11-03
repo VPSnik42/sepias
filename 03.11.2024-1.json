@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Stevens",
+    "age": 22,
+    "address": {
+        "street": "Kevin Route",
+        "city": "East Nathan",
+        "state": "North Dakota",
+        "zip": "45137"
+    },
+    "contact": {
+        "phone": "(571)874-9177x93530",
+        "servicePhone": "800531185"
+    },
+    "birthday": "2003-25-03",
+    "ip": "152.249.110.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Institution certainly these care. Own accept through lead law.\nHard stage former memory describe new. Deal parent begin despite. Over garden among live section red. Than budget surface.",
+        "bio": "How toward whatever hospital truth light. Middle tell large compare ago final worry. Can night kind necessary assume win."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
