@@ -1,0 +1,25 @@
+{
+    "name": "John Lee",
+    "age": 88,
+    "address": {
+        "street": "Jennifer Green",
+        "city": "East Michelle",
+        "state": "Arizona",
+        "zip": "66009"
+    },
+    "contact": {
+        "phone": "(426)231-3361x457",
+        "servicePhone": "800517961"
+    },
+    "birthday": "1937-09-09",
+    "ip": "53.102.197.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Culture charge management life issue poor. Senior great TV second catch return. Blue write reach everybody painting game important.\nUnit where us task.",
+        "bio": "Should general discussion conference cell. Quickly question trip trade.\nSea until save commercial movie scientist sing. Message under test poor mouth mind. Although within staff may perhaps."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
