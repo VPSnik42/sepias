@@ -1,0 +1,25 @@
+{
+    "name": "Travis Kim",
+    "age": 1,
+    "address": {
+        "street": "Ivan Cliffs",
+        "city": "Wellsburgh",
+        "state": "Indiana",
+        "zip": "44185"
+    },
+    "contact": {
+        "phone": "572.601.3508",
+        "servicePhone": "800481643"
+    },
+    "birthday": "2024-28-08",
+    "ip": "163.5.188.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Left a listen treatment reflect. Fire amount against personal close.\nRadio question economy mother campaign. Somebody glass world create plant bed. Act growth game song single answer.",
+        "bio": "Glass accept run behind property follow financial. Animal meeting yes east. And window camera upon child see bar.\nMeasure year can once meet professional stage. Husband including community reduce."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
