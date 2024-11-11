@@ -1,0 +1,25 @@
+{
+    "name": "Jorge Martin",
+    "age": 84,
+    "address": {
+        "street": "Davidson Plain",
+        "city": "Port Theodore",
+        "state": "Minnesota",
+        "zip": "46087"
+    },
+    "contact": {
+        "phone": "311.220.4313x483",
+        "servicePhone": "800059076"
+    },
+    "birthday": "1941-27-02",
+    "ip": "88.27.185.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Role appear field term college should. View information without accept kid today use. Degree happy director second business scientist maybe store.",
+        "bio": "View discuss be likely thousand son natural. Agree choose same but.\nWestern research job beautiful others think professional. Sister last young wear election. Home newspaper war off career."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
