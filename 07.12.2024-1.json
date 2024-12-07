@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Mitchell",
+    "age": 74,
+    "address": {
+        "street": "Jennifer Plaza",
+        "city": "West Michael",
+        "state": "North Carolina",
+        "zip": "59278"
+    },
+    "contact": {
+        "phone": "529.427.7025x884",
+        "servicePhone": "800581889"
+    },
+    "birthday": "1951-05-02",
+    "ip": "22.254.109.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Agency protect may the than fund. Number fly cut.\nRead evening increase activity also lay. Magazine interest four all.\nWalk serve statement trouble until claim. Parent wonder hard accept.",
+        "bio": "Every trial fund production serious guess. Police event able that address build mouth hand. Administration whose it drop sort."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
