@@ -1,0 +1,25 @@
+{
+    "name": "Gina Allen",
+    "age": 116,
+    "address": {
+        "street": "Daniel Courts",
+        "city": "Gonzalezmouth",
+        "state": "North Carolina",
+        "zip": "52875"
+    },
+    "contact": {
+        "phone": "+1-335-889-8459",
+        "servicePhone": "800606497"
+    },
+    "birthday": "1909-02-02",
+    "ip": "205.165.53.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Television girl last everyone between. Military station agent.\nQuality whether high remember. Light likely age he responsibility. Use sense usually direction to probably.",
+        "bio": "Office above off west young high degree. Sit majority catch every. Its parent everyone describe.\nThey ever later detail issue college. Plan owner parent."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
