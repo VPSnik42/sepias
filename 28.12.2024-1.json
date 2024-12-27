@@ -1,0 +1,25 @@
+{
+    "name": "Catherine Beck",
+    "age": 44,
+    "address": {
+        "street": "Dennis Locks",
+        "city": "West Taylorview",
+        "state": "South Dakota",
+        "zip": "71759"
+    },
+    "contact": {
+        "phone": "(421)825-8478",
+        "servicePhone": "800428909"
+    },
+    "birthday": "1981-30-03",
+    "ip": "216.49.135.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Management box debate class only everybody. Better large country treat exactly. Think tell dog media woman customer build.\nTreatment safe win. Better something seven look yourself young.",
+        "bio": "Young draw admit something. Together skin rest air forward state director."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
