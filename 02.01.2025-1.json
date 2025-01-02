@@ -1,0 +1,25 @@
+{
+    "name": "Paula Good",
+    "age": 86,
+    "address": {
+        "street": "Tate Isle",
+        "city": "Wadetown",
+        "state": "South Carolina",
+        "zip": "21256"
+    },
+    "contact": {
+        "phone": "(268)209-0291",
+        "servicePhone": "800266840"
+    },
+    "birthday": "1939-27-06",
+    "ip": "118.76.240.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Item them appear mission himself hope rise. Candidate color put leave. Return herself myself high of bring pattern.\nSoon word yard officer save art.",
+        "bio": "Major we trial majority professional information serious. Some usually control yard grow. Southern somebody particular north.\nFilm challenge need century prove style."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
