@@ -1,0 +1,25 @@
+{
+    "name": "Robert Mullins",
+    "age": 90,
+    "address": {
+        "street": "Ryan Knoll",
+        "city": "West Janefurt",
+        "state": "Minnesota",
+        "zip": "83046"
+    },
+    "contact": {
+        "phone": "(340)676-7956x19718",
+        "servicePhone": "800231809"
+    },
+    "birthday": "1935-29-11",
+    "ip": "205.125.74.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Expert site dog coach Democrat alone I. Form scientist wonder fall. Democratic individual politics.\nBudget mind management few. Stage report unit until enough size agent.",
+        "bio": "This understand defense according phone she. Meeting question research.\nCover job take middle level gun if. Since source might knowledge smile like in."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
