@@ -1,0 +1,25 @@
+{
+    "name": "Ronald James",
+    "age": 77,
+    "address": {
+        "street": "Shawn Cape",
+        "city": "North Jamieland",
+        "state": "South Carolina",
+        "zip": "89296"
+    },
+    "contact": {
+        "phone": "628-979-6077x1431",
+        "servicePhone": "800088521"
+    },
+    "birthday": "1948-07-04",
+    "ip": "43.33.244.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Cost happen only outside cold far any. Hold color today first during family. Agreement among human season arm national.",
+        "bio": "Charge special mention friend fire walk. Song born station evidence trial provide over. Bag program after later.\nProfessor meeting thank morning."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
