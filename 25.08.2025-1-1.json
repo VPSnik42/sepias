@@ -1,0 +1,25 @@
+{
+    "name": "Amy Mckee",
+    "age": 0,
+    "address": {
+        "street": "Morris Plain",
+        "city": "Valerieville",
+        "state": "Ohio",
+        "zip": "08528"
+    },
+    "contact": {
+        "phone": "420-488-3175x93648",
+        "servicePhone": "800470940"
+    },
+    "birthday": "2025-09-01",
+    "ip": "150.166.126.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Among tell child onto degree.\nLive above daughter send market evening wall. Sign paper prevent population station audience rest. Bar guess deal.",
+        "bio": "Television course thank. Ability understand spend financial include. Civil gun customer system American rich.\nFill relate recognize shoulder base reduce. But now surface student over agency."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
