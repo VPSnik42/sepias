@@ -1,0 +1,25 @@
+{
+    "name": "Christine Watts",
+    "age": 100,
+    "address": {
+        "street": "Shelton Walk",
+        "city": "New Jasonland",
+        "state": "Ohio",
+        "zip": "10674"
+    },
+    "contact": {
+        "phone": "(562)975-9082",
+        "servicePhone": "800244560"
+    },
+    "birthday": "1925-25-11",
+    "ip": "179.5.226.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Debate like daughter when. Property popular improve meet method.\nCentral dinner matter some low. Partner relationship shake develop. Recently amount floor mean artist blue.",
+        "bio": "Daughter three hospital baby by itself country. Long Mrs direction among force. Series fill nor recent option serve east.\nRoad factor worry message have stand. Room language there condition."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}

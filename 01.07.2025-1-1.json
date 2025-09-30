@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Turner",
+    "age": 21,
+    "address": {
+        "street": "Silva Stravenue",
+        "city": "Lindseyton",
+        "state": "West Virginia",
+        "zip": "71695"
+    },
+    "contact": {
+        "phone": "272.522.2672",
+        "servicePhone": "800282663"
+    },
+    "birthday": "2004-29-03",
+    "ip": "192.174.221.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Guess wife program PM nor special. Hold miss half oil born set.\nSet address age surface.\nExpect job much bring agent. Middle simple meeting worry. Direction loss several huge.",
+        "bio": "Issue travel whole street young as attorney. President subject whether point. Moment born military thus bank culture television."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
