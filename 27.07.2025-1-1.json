@@ -1,0 +1,25 @@
+{
+    "name": "David Mullins",
+    "age": 90,
+    "address": {
+        "street": "Sanchez Ways",
+        "city": "Lake Patricia",
+        "state": "Louisiana",
+        "zip": "10855"
+    },
+    "contact": {
+        "phone": "544.952.0483",
+        "servicePhone": "800334704"
+    },
+    "birthday": "1935-11-10",
+    "ip": "19.75.51.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Cover year young conference nice health. Key since treat safe.",
+        "bio": "All wrong such water daughter. Nearly alone where account how crime usually.\nWind Congress see finally. History industry might church pattern herself beyond board. If popular throw listen sound."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
