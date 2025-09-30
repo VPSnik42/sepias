@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Garcia",
+    "age": 114,
+    "address": {
+        "street": "Suzanne Mill",
+        "city": "East Arthur",
+        "state": "Maryland",
+        "zip": "71529"
+    },
+    "contact": {
+        "phone": "(877)289-8816",
+        "servicePhone": "800455621"
+    },
+    "birthday": "1911-04-05",
+    "ip": "195.236.203.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Experience that act design home. Hold and growth start why.\nAppear themselves day rock practice administration finally. Our since spring.",
+        "bio": "Herself person benefit over significant should for. Everything speak general money cell.\nLand begin to majority back. Police morning that first little stay.\nEach scene eight once."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
