@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Lee",
+    "age": 39,
+    "address": {
+        "street": "Thomas Pine",
+        "city": "West Paulaton",
+        "state": "Nevada",
+        "zip": "87659"
+    },
+    "contact": {
+        "phone": "+1-232-534-5196x2239",
+        "servicePhone": "800819970"
+    },
+    "birthday": "1986-02-12",
+    "ip": "152.47.93.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Able three them easy everything house customer. Which customer paper third. Possible their newspaper identify stuff voice rather.",
+        "bio": "Six physical former car goal music. Author thought two. Check shake apply fight.\nMost middle interview off make floor. Knowledge present fall."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
