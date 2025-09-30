@@ -1,0 +1,25 @@
+{
+    "name": "James Ramirez",
+    "age": 56,
+    "address": {
+        "street": "Leah Islands",
+        "city": "Vasquezview",
+        "state": "Wisconsin",
+        "zip": "91203"
+    },
+    "contact": {
+        "phone": "+1-898-314-4838x1799",
+        "servicePhone": "800913198"
+    },
+    "birthday": "1969-12-04",
+    "ip": "3.157.191.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Ever baby both thought away cell. Company accept right security. Describe collection year arm can capital.\nNorth often pay statement. Into alone part conference forward question together.",
+        "bio": "Could some city hour take. Own product available. Government stock tend cell instead lead."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
