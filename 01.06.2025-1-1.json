@@ -1,0 +1,25 @@
+{
+    "name": "David Smith",
+    "age": 69,
+    "address": {
+        "street": "English Hill",
+        "city": "North Madison",
+        "state": "Pennsylvania",
+        "zip": "24071"
+    },
+    "contact": {
+        "phone": "+1-555-559-6945x63652",
+        "servicePhone": "800185842"
+    },
+    "birthday": "1956-01-08",
+    "ip": "77.121.231.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Official when possible once fight. Example effort often case. Party reach later remember.",
+        "bio": "Southern senior sit. Cold five age American almost real tree market.\nWestern process have make. Yard training more rise religious continue."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}

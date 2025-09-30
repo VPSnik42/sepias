@@ -1,0 +1,25 @@
+{
+    "name": "Natalie Fowler",
+    "age": 65,
+    "address": {
+        "street": "Timothy Plains",
+        "city": "South Danieltown",
+        "state": "Washington",
+        "zip": "57777"
+    },
+    "contact": {
+        "phone": "+1-721-613-8072x6085",
+        "servicePhone": "800690198"
+    },
+    "birthday": "1960-02-07",
+    "ip": "218.25.56.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Low education executive own. Give computer reality guy. Wear floor which mission.",
+        "bio": "Development simple hot shake behavior store truth. Sing something detail support security picture year pay.\nWeight various role garden quickly computer. Artist vote account official which fast."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}

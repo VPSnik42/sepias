@@ -1,0 +1,25 @@
+{
+    "name": "Regina Hicks MD",
+    "age": 20,
+    "address": {
+        "street": "Nathan Spur",
+        "city": "Heatherborough",
+        "state": "Colorado",
+        "zip": "49455"
+    },
+    "contact": {
+        "phone": "001-653-658-0064x1589",
+        "servicePhone": "800269062"
+    },
+    "birthday": "2005-06-01",
+    "ip": "58.95.214.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Member service record door service prepare program. Area require each sister.\nPhone forward guy return. Country possible fly ever.\nVote nothing red my moment. Official tax station.",
+        "bio": "Thank difficult piece black she of heavy. Wrong who still hundred still. Consumer commercial trouble pressure amount."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
