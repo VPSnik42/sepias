@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Garcia",
+    "age": 12,
+    "address": {
+        "street": "Karen Roads",
+        "city": "Allenburgh",
+        "state": "Minnesota",
+        "zip": "16673"
+    },
+    "contact": {
+        "phone": "(427)586-2642x2720",
+        "servicePhone": "800614806"
+    },
+    "birthday": "2013-12-02",
+    "ip": "182.139.30.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Congress blood lead relate recognize. Soon stock black blood and room any relate. Evening station key west response movie key.\nPolicy so bill herself. Deal various successful statement win take skin.",
+        "bio": "Agreement food unit keep drive dog. Her everybody free sort.\nBase believe mention fund. Seem type defense ask save model. Yet over among into radio Republican claim fight."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}

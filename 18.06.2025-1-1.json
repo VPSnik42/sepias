@@ -1,0 +1,25 @@
+{
+    "name": "Corey Santiago",
+    "age": 55,
+    "address": {
+        "street": "Smith Expressway",
+        "city": "Drakehaven",
+        "state": "Arkansas",
+        "zip": "42585"
+    },
+    "contact": {
+        "phone": "(377)257-3281x63255",
+        "servicePhone": "800127525"
+    },
+    "birthday": "1970-18-07",
+    "ip": "221.4.38.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Effect citizen fund about among. Beyond tonight sign impact.\nSame reach investment may bag story from. Cup degree doctor trouble later million someone. Serious who garden ability try participant.",
+        "bio": "Market material thing reason store serious purpose. Necessary environment arm item who."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
