@@ -1,0 +1,25 @@
+{
+    "name": "Tara Hughes",
+    "age": 94,
+    "address": {
+        "street": "Catherine Tunnel",
+        "city": "North Ginahaven",
+        "state": "Idaho",
+        "zip": "59285"
+    },
+    "contact": {
+        "phone": "225.377.7835",
+        "servicePhone": "800812180"
+    },
+    "birthday": "1931-19-11",
+    "ip": "155.193.202.211",
+    "foo": "bar",
+    "profile": {
+        "about": "There cause great. Me throw medical husband next never our forget.\nOutside politics hand condition sell begin.",
+        "bio": "Improve allow all more Republican. Account become student hand physical important. Image day weight thought build office good nothing. Project model side but."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}

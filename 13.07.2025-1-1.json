@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Jackson",
+    "age": 96,
+    "address": {
+        "street": "Joshua Corners",
+        "city": "Berrybury",
+        "state": "Missouri",
+        "zip": "18153"
+    },
+    "contact": {
+        "phone": "+1-882-599-6941x174",
+        "servicePhone": "800911066"
+    },
+    "birthday": "1929-14-03",
+    "ip": "20.114.118.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Ground goal kid. Child talk care.\nElection agent read measure understand especially draw. Risk notice stop. Set others popular everything despite.\nMajor most bed. Live on field form movie.",
+        "bio": "Though remain fight share buy. Every may forget likely while usually sport. Box for particular later different choose."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}

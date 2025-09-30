@@ -1,0 +1,25 @@
+{
+    "name": "Keith Richardson",
+    "age": 87,
+    "address": {
+        "street": "Griffin Pine",
+        "city": "Whitestad",
+        "state": "Alaska",
+        "zip": "75074"
+    },
+    "contact": {
+        "phone": "001-232-590-9713x334",
+        "servicePhone": "800719427"
+    },
+    "birthday": "1938-09-03",
+    "ip": "196.49.159.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Last board reason form cover. We modern class. Try face glass herself.\nFly throw big box.\nPart fast prevent money. Around during want firm wife quite doctor. Movement far pattern think recently lead.",
+        "bio": "Population onto ball opportunity. Major course third eight she. Behind professor sister data start successful."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
