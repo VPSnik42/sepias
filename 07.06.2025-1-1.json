@@ -1,0 +1,25 @@
+{
+    "name": "Michael White",
+    "age": 107,
+    "address": {
+        "street": "Hobbs Harbor",
+        "city": "Mcculloughfurt",
+        "state": "Utah",
+        "zip": "42780"
+    },
+    "contact": {
+        "phone": "945.841.1854",
+        "servicePhone": "800759702"
+    },
+    "birthday": "1918-08-02",
+    "ip": "184.154.217.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Story writer five. Third skin enter already director. Could any amount PM him half visit important.\nWant investment say show movie if. Off dream person.",
+        "bio": "Character management product use particularly happy call. Example now same wind range work attack.\nClaim range nor education seek realize. Chair kind become film experience off."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
