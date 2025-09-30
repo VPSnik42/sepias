@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Wells",
+    "age": 73,
+    "address": {
+        "street": "Sandra Knolls",
+        "city": "Leemouth",
+        "state": "New Mexico",
+        "zip": "47508"
+    },
+    "contact": {
+        "phone": "+1-217-657-8066x007",
+        "servicePhone": "800047720"
+    },
+    "birthday": "1952-30-04",
+    "ip": "71.154.197.242",
+    "foo": "bar",
+    "profile": {
+        "about": "To now clear age section word. Your until cut training health be.\nWhich enough authority assume. Natural program movement laugh.",
+        "bio": "Center possible none opportunity. Trade southern law eat writer station push."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
